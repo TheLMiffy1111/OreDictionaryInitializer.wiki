@@ -1,9 +1,7 @@
 To add a new custom entry, enter the entry in the config file like this:  
   
 If it's a block, enter in S:blocks:  
-oreDictEntry-modID-Block-damageValue;oreDictEntry-modID-Block-damageValue  
+oreDictEntry1+oreDictEntry2+etc,modID,Block,damageValue1+damageValue2+etc;oreDictEntry1+oreDictEntry2+etc,modID,Block,damageValue1+damageValue2+etc;etc.  
   
 If it's an item, enter in S:items:  
-oreDictEntry-modID-Item-damageValue;oreDictEntry-modID-Item-damageValue  
-
-etc, each entry separated with a semicolon.
+oreDictEntry1+oreDictEntry2+etc,modID,Item,damageValue1+damageValue2+etc;oreDictEntry1+oreDictEntry2+etc,modID,Item,damageValue1+damageValue2+etc;etc.  
